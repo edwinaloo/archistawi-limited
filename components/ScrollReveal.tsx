@@ -1,12 +1,12 @@
 'use client';
 
-import { useEffect, useRef, ReactNode } from 'react';
+import React, { useEffect, useRef, ReactNode } from 'react';
 
 interface Props {
   children: ReactNode;
   delay?: 0 | 1 | 2 | 3 | 4;
   className?: string;
-  tag?: keyof JSX.IntrinsicElements;
+  tag?: keyof React.JSX.IntrinsicElements;
 }
 
 export default function ScrollReveal({ children, delay = 0, className = '', tag: Tag = 'div' }: Props) {
